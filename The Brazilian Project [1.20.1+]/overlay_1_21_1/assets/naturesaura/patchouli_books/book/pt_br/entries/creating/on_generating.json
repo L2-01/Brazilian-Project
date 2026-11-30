@@ -1,0 +1,17 @@
+{
+    "name": "Sobre Criar Aura",
+    "icon": "naturesaura:gold_leaf",
+    "category": "naturesaura:creating",
+    "advancement": "naturesaura:wood_stand",
+    "priority": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(thing)Criar$() $(aura) é uma prática que logo será necessária para qualquer botânico mágico que a utilize. Antes de entrar no assunto, deve-se notar que existem vários $(thing)dispositivos$() cujo único propósito é criar $(aura), a maioria dos quais o leitor poderá descobrir mais adiante. Por padrão, a maioria desses dispositivos não tem a $(thing)força criacional$() para criar $(aura) além do alcance do $(l:items/eye)Olho Ambiental$()."
+        },
+        {
+            "type": "text",
+            "text": "Quando uma quantidade de $(aura) próxima disso for atingida na área, esses dispositivos de criação se comportarão de formas diferentes, alguns desligando por completo, outros continuando seu comportamento sem criar $(aura) no processo. Quando isso ocorrer, fique atento a $(thing)faíscas vermelhas$() saindo deles. É claro que eles podem ser parados manualmente com um $(l:devices/aura_detector)Detector de Aura$() ou similar. $(p)Mais adiante, esse comportamento pode ser alterado usando o $(l:creating/generator_limit_remover)Catalisador de Criação$()."
+        }
+    ]
+}

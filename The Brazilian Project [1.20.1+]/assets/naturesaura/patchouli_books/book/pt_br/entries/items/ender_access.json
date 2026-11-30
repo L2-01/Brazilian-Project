@@ -1,0 +1,17 @@
+{
+    "name": "Ocular do Ender",
+    "icon": "naturesaura:ender_access",
+    "category": "naturesaura:items",
+    "advancement": "naturesaura:aura_bottle_end",
+    "pages": [
+        {
+            "type": "text",
+            "text": "O $(item)Ocular do Ender$() é, simplificando, uma versão portátil do $(l:using/ender_crate)Caixote do Ender$(). Após dar-lhe um $(thing)Nome do Ender$() da mesma forma, interagir com ele enquanto o segura abrirá o armazenamento ali mesmo. Para isso, é necessário um $(l:items/aura_cache)Cache de Aura$() do qual um pouco de $(aura) será drenada."
+        },
+        {
+            "type": "crafting",
+            "text": "Criando o $(item)Ocular do Ender$()",
+            "recipe": "naturesaura:ender_access"
+        }
+    ]
+}

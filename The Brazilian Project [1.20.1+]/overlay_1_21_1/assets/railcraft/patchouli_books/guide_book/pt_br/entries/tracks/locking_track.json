@@ -1,0 +1,19 @@
+{
+    "name": "Trilho de Travamento",
+    "icon": "railcraft:iron_locking_track",
+    "category": "railcraft:tracks",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Quando desenergizados, esses trilhos agarram e seguram qualquer carrinho que passe sobre eles. E, ao contrário dos Trilhos Elétricos, o carrinho não pode ser empurrado para fora. Além disso, ao bater no trilho com um Pé de Cabra você pode mudar de modo. Alguns desses modos têm setas no trilho. Quando um trilho desenergizado com um carrinho em cima é energizado, ele lança o carrinho na direção da seta."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Modos:$(li)Modo Travamento — Padrão, libera o carrinho quando energizado, mas não o impulsiona.$(li)Modo Travamento de Trem — Quando energizado, permanece energizado até 10 segundos depois que todo o trem sai do trilho ou outro trem/carrinho se aproxima. Não impulsiona carrinhos.$(li)Modo Embarque — Quando energizado, impulsiona o carrinho na direção da seta."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Modos:$(li)Modo Embarque de Trem — Quando energizado, permanece energizado até 10 segundos depois que todo o trem sai do trilho ou outro trem/carrinho se aproxima. Impulsiona na direção da seta.$(li)Modo Retenção — Quando energizado, impulsiona o carrinho na direção em que ele viajava originalmente quando foi travado.$(li)Modo Retenção de Trem — Quando energizado, permanece energizado até 10 segundos depois que todo o trem sai do trilho ou outro trem/carrinho se aproxima. Impulsiona na direção do deslocamento."
+        }
+    ]
+}

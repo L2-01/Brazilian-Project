@@ -1,0 +1,22 @@
+{
+    "name": "Catalisador de Criação",
+    "icon": "naturesaura:generator_limit_remover",
+    "category": "naturesaura:creating",
+    "advancement": "naturesaura:offering",
+    "priority": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "Como descrito na seção $(l:creating/on_generating)Sobre Criar Aura$(), a maioria dos $(thing)dispositivos criacionais$() não tem a capacidade de criar $(aura) além de certo ponto. O $(item)Catalisador de Criação$() resolve facilmente esse problema: colocá-lo diretamente abaixo de qualquer dispositivo criacional fará com que seu limite seja removido, permitindo gerar $(aura) muito além do ponto mencionado.$(br)Isso não custa nada em troca."
+        },
+        {
+            "type": "text",
+            "text": "Embora gerar $(aura) indefinidamente possa ser uma perspectiva empolgante para alguns botânicos mágicos, também foi descoberto recentemente que fazê-lo pode ser de pouca utilidade devido ao $(l:intro/aura#fizzling)Desvanecimento da Aura$(). Isso deve ser mantido em mente e mitigado usando um dispositivo como o $(l:devices/aura_detector)Detector de Aura$()."
+        },
+        {
+            "type": "crafting",
+            "recipe": "naturesaura:generator_limit_remover",
+            "text": "Fabricando o $(item)Catalisador de Criação$() usando os símbolos"
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "name": "Anel da Última Chance",
+    "icon": "naturesaura:death_ring",
+    "category": "naturesaura:items",
+    "advancement": "naturesaura:sky_ingot",
+    "pages": [
+        {
+            "type": "text",
+            "text": "Quando se está preso, como dizem, entre a cruz e a espada, pouco se pode fazer — às vezes, a $(thing)morte$() simplesmente tem que ser aceita como uma ocorrência.$(p)Era o que os botânicos mágicos pensavam antes de perceberem que a $(thing)própria morte$() poderia ser $()evitada$() usando algo tão simples quanto um anel: o $(item)Anel da Última Chance$(), quando colocado em qualquer lugar do"
+        },
+        {
+            "type": "text",
+            "text": "inventário, impedirá sua morte curando-o e $(thing)desaparecendo$() no processo, semelhante ao $(item)Totem da Imortalidade$()."
+        },
+        {
+            "type": "crafting",
+            "text": "Criando o $(item)Anel da Última Chance$()$(p)$(italic)Este Anel serve perfeitamente",
+            "recipe": "naturesaura:death_ring"
+        }
+    ]
+}

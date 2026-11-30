@@ -1,0 +1,25 @@
+{
+    "name": "Absorvedor Herbívoro",
+    "icon": "naturesaura:flower_generator",
+    "category": "naturesaura:creating",
+    "advancement": "naturesaura:infused_materials",
+    "pages": [
+        {
+            "type": "text",
+            "text": "Um item do mundo que certamente possui níveis naturais bem altos de $(aura) é conhecido por ser a $(item)flor$(). Isso pode ser aproveitado usando o $(item)Absorvedor Herbívoro$(), que, quando colocado no mundo, consumirá qualquer flor pequena nas proximidades e converterá sua energia em $(aura)."
+        },
+        {
+            "type": "text",
+            "text": "A ressalva, no entanto, é que abastecê-lo sempre com a mesma flor fará com que ele perca a capacidade de consumir a $(aura) daquela flor.$(br)Isso significa que, se alguém quiser fazer o absorvedor funcionar eficientemente, terá que abastecê-lo com $(thing)diferentes tipos$() de flores, uma após a outra.$(br)Para o absorvedor alcançar a eficiência máxima, cerca de seis tipos diferentes devem ser necessários."
+        },
+        {
+            "type": "text",
+            "text": "Além disso, deve-se dizer que, como as flores com que é abastecido aparecem naturalmente apenas no reino do $(thing)Superfície$(), essa também é a única área onde este dispositivo funciona. Em outros reinos, por exemplo, as regiões mais $(thing)infernais$(), esta máquina não terá efeito."
+        },
+        {
+            "type": "crafting",
+            "recipe": "naturesaura:flower_generator",
+            "text": "Criando o $(item)Absorvedor Herbívoro$()"
+        }
+    ]
+}

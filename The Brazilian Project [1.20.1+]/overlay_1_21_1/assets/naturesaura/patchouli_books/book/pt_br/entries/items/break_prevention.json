@@ -1,0 +1,17 @@
+{
+    "name": "Símbolo de Eir",
+    "icon": "naturesaura:break_prevention",
+    "category": "naturesaura:items",
+    "advancement": "naturesaura:sky_ingot",
+    "pages": [
+        {
+            "type": "text",
+            "text": "Poucas coisas são mais desagradáveis do que sua $(thing)ferramenta$() favorita quebrar quando mais se precisa dela, removendo até a capacidade de repará-la e tornando inúteis todos os esforços de encantamento. Para mitigar esse problema, o $(item)Símbolo de Eir$() pode ser aplicado a qualquer ferramenta usando uma $(thing)bigorna$(). Quaisquer ferramentas com este símbolo aplicado, em vez de quebrar quando a durabilidade chegar a zero, simplesmente $(thing)pararão de funcionar$()."
+        },
+        {
+            "type": "naturesaura:tree_ritual",
+            "text": "Criando o $(item)Símbolo de Eir$() usando o $(l:practices/tree_ritual)Ritual da Floresta$()",
+            "recipe": "naturesaura:break_prevention"
+        }
+    ]
+}

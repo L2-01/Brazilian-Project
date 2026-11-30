@@ -1,0 +1,21 @@
+{
+  "name": "Recargas e combustível",
+  "icon": "minecraft:coal",
+  "category": "advancedperipherals:metaphysics",
+  "advancement": "advancedperipherals:weak_automata_core",
+  "priority": true,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Todas as operações que alteram o mundo consomem combustível da tartaruga (claro, a menos que você desative o uso de combustível na configuração do CC:Tweaked).$(p)Além disso, a maioria dessas operações tem recargas, então leve isso em conta no seu código. Felizmente, toda recarga ativa pode ser consultada por métodos do periférico."
+    },
+    {
+      "type": "text",
+      "text": "Acha que as recargas são longas demais? É aí que a taxa de consumo de combustível ajuda!$(p)Uma taxa de consumo maior reduz a recarga, mas obviamente aumenta o consumo de combustível. Por exemplo, se uma operação de clique exige 1 ponto de combustível e tem recarga de 5 segundos, com consumo de combustível 2 você pode fazer um clique a cada 2,5 segundos, ao custo de 2 pontos de combustível."
+    },
+    {
+      "type": "text",
+      "text": "No entanto, a taxa de consumo de combustível não é tão simples! Todo núcleo de autômato tem um limite máximo de consumo, que pode ser consultado pelo método $(l)getConfiguration$().$(p)Além disso, o custo de combustível cresce mais rápido que a queda da recarga. Consumo de combustível 3 exige 4 pontos de combustível, consumo 4 exige mais pontos de combustível, e assim por diante."
+    }
+  ]
+}

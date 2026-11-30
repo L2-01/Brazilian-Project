@@ -1,0 +1,17 @@
+{
+  "name": "Empilhador de Colmeias",
+  "icon": "modularbees:modular_beehive_stacker",
+  "read_by_default": true,
+  "category": "modularbees:beehive",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Empilhador de Colmeias",
+      "text": "O Empilhador pode aumentar o tamanho máximo das pilhas no inventário de saída da colmeia; cada empilhador fornece 3x o tamanho de pilha por padrão.$(br)Ao usar vários empilhadores ao mesmo tempo, os bônus de tamanho se somam."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "modularbees:modular_beehive_stacker"
+    }
+  ]
+}

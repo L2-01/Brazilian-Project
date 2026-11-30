@@ -1,0 +1,22 @@
+{
+    "name": "Revestimento",
+    "icon": "bigreactors:fluidizercasing",
+    "category": "bigreactors:fluidizer-parts",
+    "read_by_default": true,
+    "sortnum": 1,
+    "pages": [
+        {
+            "type": "spotlight",
+            "item": "bigreactors:fluidizercasing",
+            "link_recipe": true,
+            "title": "Revestimento",
+            "text": "Os blocos de Revestimento são os blocos de construção do Fluidificador.$(br2)Eles são necessários para montar sua estrutura e também são usados para fabricar as outras peças. Os blocos de Revestimento também podem preencher as faces do Fluidificador, se você não gostar muito de vidro."
+        },
+        {
+            "type": "crafting-part_usage",
+            "crafting.title1": "Revestimento",
+            "crafting.recipe1": "bigreactors:fluidizer/casing",
+            "usage.text": "$(l)Obrigatória:$() são exigidas para construir a moldura$(br)$(l)Posições válidas:$() qualquer uma$(br)$(l)Interface gráfica:$() não"
+        }
+    ]
+}
